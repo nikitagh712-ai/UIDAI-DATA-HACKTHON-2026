@@ -53,6 +53,7 @@ Key Columns:Date,State,District,Biometric Type,Count
 
 
 ## Repository Structure
+```
 ├── data/
 | ├──enrollment_data 0 to 5lac.csv
 | ├──enrollment_data 5 to 10lac.csv
@@ -72,8 +73,7 @@ Key Columns:Date,State,District,Biometric Type,Count
 | ├──biometric_data 15 to 20lac.csv
 │     ├──total_biometric.xls
 │
-├── notebooks/
-│ ├── 01_data_cleaning.ipynb
+├── data_analysis/
 │ ├── 02_enrollment_analysis.ipynb
 │ ├── 03_demographic_analysis.ipynb
 │ └── 04_biometric_analysis.ipynb
@@ -81,7 +81,8 @@ Key Columns:Date,State,District,Biometric Type,Count
 ├── visuals/
 │ └── charts & dashboards
 │
-└── README.md
+└── README.
+```
 
 
 ## Conclusions
