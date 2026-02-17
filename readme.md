@@ -1,5 +1,4 @@
 # UIDAI_HACKTHON_2026 INDIAN STATES AADHAR ANALYSIS
-
 ## Project Overview
 
 This project analyzes Aadhaar enrollment data for 2025 to uncover demographic, geographic, and biometric trends across India. The goal is to move beyond basic counts and provide decision‑grade insights that can help identify enrollment gaps, age‑group coverage issues, and regional disparities.
